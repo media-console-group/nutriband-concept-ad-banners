@@ -7,7 +7,7 @@
  * don't wrap it in a function or bundle it — or most exchanges' macro
  * scanners won't find it.
  */
-var clickTag = "https://gracinting.github.io/nutriband-ir-concept/";
+var clickTag = "https://media-console-group.github.io/nutriband-ir-concept/";
 
 // Where the in-banner email sign-up is sent. Set this to the IR team's
 // list endpoint (Mailchimp/HubSpot/Klaviyo form action, a Netlify/Zapier
